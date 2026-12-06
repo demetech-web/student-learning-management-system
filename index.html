@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Learning Platform</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>LearnHub LMS</h1>
+        <p>Learn new skills, one course at a time.</p>
+    </header>
+
+
+<h2>Create a New Course</h2>
+
+<form id="course-form">
+    <input type="text" id="title" placeholder="Course Title" required>
+
+    <input type="text" id="description" placeholder="Course Description" required>
+
+    <input type="text" id="category" placeholder="Course Category" required>
+
+    <button type="submit">Add Course</button>
+</form>
+
+
+
+    <main>
+        <h2>Available Courses</h2>
+        <input
+    type="text"
+    id="search"
+    placeholder="Search courses by title or category..."
+>
+
+        <div id="course-list"></div>
+    </main>
+
+
+<h2>Add Learning Material</h2>
+
+<form id="material-form">
+
+    <select id="material-course" required>
+        <option value="">Select a Course</option>
+    </select>
+
+    <input
+        type="text"
+        id="material-title"
+        placeholder="Lesson Title"
+        required
+    >
+
+    <textarea
+        id="material-content"
+        placeholder="Write your lesson notes here..."
+        required
+    ></textarea>
+
+    <button type="submit">Add Learning Material</button>
+
+</form>
+
+<h2>Course Materials</h2>
+
+
+<div id="materials-list"></div>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
